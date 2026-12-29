@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: StudioBaris 1.2.3\n"
+"Project-Id-Version: StudioBaris 1.2.4\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/studiobaris\n"
 "POT-Creation-Date: 2026-12-15 08:56+0000\n"
 "Language: nl_NL\n"
@@ -22,10 +22,6 @@ msgid ""
 msgstr ""
 "Toon de projecten en klantreviews die je met de StudioBaris-app plaatst op "
 "je eigen WordPress-site, op elk thema."
-
-#. Author of the plugin
-msgid "StudioBaris"
-msgstr "StudioBaris"
 
 #. Author URI of the plugin
 msgid "https://studiobaris.nl"
@@ -813,3 +809,50 @@ msgstr ""
 msgctxt "URL slug of the projects page"
 msgid "projects"
 msgstr "projecten"
+
+#: includes/kern.php
+msgid "What do you think of StudioBaris?"
+msgstr "Wat vind je van StudioBaris?"
+
+#: includes/kern.php
+msgid ""
+"Your projects are on your site. Would you write an honest review in the "
+"WordPress plugin directory about how it works for you? It helps other "
+"tradespeople."
+msgstr ""
+"Je projecten staan op je site. Wil je in de WordPress-store eerlijk "
+"opschrijven hoe het je bevalt? Andere vakmannen hebben daar wat aan."
+
+#: includes/kern.php
+msgid "Write a review"
+msgstr "Schrijf een review"
+
+#: includes/kern.php
+msgid "Do not show again"
+msgstr "Niet meer tonen"
+
+#: includes/kern.php
+msgid ""
+"You need a free WordPress.org account for this. That is not the login of "
+"this website."
+msgstr ""
+"Je hebt er een gratis WordPress.org-account voor nodig. Dat is niet de inlog"
+" van deze website."
+
+#. translators: %s: email address
+#: includes/kern.php
+#, php-format
+msgid "Something not working well? Email %s."
+msgstr "Loopt er iets niet goed? Mail %s."
+
+#: includes/kern.php
+msgid "Sorry, you are not allowed to do that."
+msgstr "Je hebt hier geen rechten voor."
+
+#: includes/kern.php
+msgid "Stuck?"
+msgstr "Kom je er niet uit?"
+
+#: includes/kern.php
+msgid "We will connect your site for you, free of charge. Send us a message."
+msgstr "Wij koppelen je site gratis voor je. Stuur ons een bericht."

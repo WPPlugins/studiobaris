@@ -2,7 +2,7 @@
 /**
  * Plugin Name: StudioBaris
  * Description: Show the projects and customer reviews you post with the StudioBaris app on your own WordPress site, on any theme.
- * Version: 1.2.3
+ * Version: 1.2.4
  * Author: StudioBaris
  * Author URI: https://studiobaris.nl
  * Requires at least: 6.0
@@ -26,7 +26,7 @@ if (defined('SB_EMBED_VERSION')) {
     return;
 }
 
-define('STUDIOBARIS_VERSION', '1.2.3');
+define('STUDIOBARIS_VERSION', '1.2.4');
 define('STUDIOBARIS_HOOFDBESTAND', __FILE__);
 
 require_once __DIR__ . '/includes/kern.php';

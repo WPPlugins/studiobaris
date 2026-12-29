@@ -106,5 +106,7 @@ function studiobaris_uninstall() {
 
     // Sinds 1.2.1: wie de beveiligingsmelding wegklikte (per gebruiker).
     delete_metadata('user', 0, 'studiobaris_aios_weg', '', true);
+    // Sinds 1.2.4: wie de reviewvraag wegklikte (per gebruiker).
+    delete_metadata('user', 0, 'studiobaris_reviewvraag_weg', '', true);
 }
 studiobaris_uninstall();

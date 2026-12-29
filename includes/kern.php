@@ -184,6 +184,18 @@ function studiobaris_settings_page() {
             </form>
         </div>
 
+        <?php // Sinds 1.2.4: gratis hulp, zolang de site niet gekoppeld is. Gewone links: er gaat niets weg tot iemand klikt. ?>
+        <div style="background:#F1F5F9;border:1px solid #dbe3ec;border-radius:10px;padding:14px 20px;margin:0 0 22px;max-width:780px;box-sizing:content-box">
+            <h2 style="margin:0 0 4px"><?php esc_html_e('Stuck?', 'studiobaris'); ?></h2>
+            <p style="margin:0 0 8px"><?php esc_html_e('We will connect your site for you, free of charge. Send us a message.', 'studiobaris'); ?></p>
+            <?php // In het Engels mail voorop: in de VS gebruikt bijna niemand WhatsApp. ?>
+            <?php if (strpos(get_user_locale(), 'en') === 0) : ?>
+            <p style="margin:0"><a href="mailto:info@studiobaris.nl">info@studiobaris.nl</a> &nbsp;&middot;&nbsp; <a href="https://wa.me/31616732105" target="_blank" rel="noopener">WhatsApp</a></p>
+            <?php else : ?>
+            <p style="margin:0"><a href="https://wa.me/31616732105" target="_blank" rel="noopener">WhatsApp</a> &nbsp;&middot;&nbsp; <a href="mailto:info@studiobaris.nl">info@studiobaris.nl</a></p>
+            <?php endif; ?>
+        </div>
+
         <details style="max-width:780px;margin:0 0 22px">
             <summary style="cursor:pointer;font-weight:600"><?php esc_html_e('Already have an account? Connect with your slug and key', 'studiobaris'); ?></summary>
             <p><?php esc_html_e('For example after reinstalling the plugin, or when your account was made in the app. Log in to the app, open "Connect your website" and copy your slug and key from there.', 'studiobaris'); ?></p>
@@ -212,6 +224,8 @@ function studiobaris_settings_page() {
                 <p style="margin:10px 0 0"><a href="https://app.studiobaris.nl" target="_blank" rel="noopener" class="button button-primary"><?php esc_html_e('Open the app', 'studiobaris'); ?></a></p>
             </div>
         </div>
+
+        <?php studiobaris_reviewvraag(); ?>
 
         <form method="post" action="options.php">
             <?php settings_fields('studiobaris'); ?>
@@ -2144,6 +2158,65 @@ add_action('admin_notices', function () {
 add_action('wp_ajax_studiobaris_aios_weg', function () {
     check_ajax_referer('studiobaris_aios_weg');
     if (current_user_can('manage_options')) update_user_meta(get_current_user_id(), 'studiobaris_aios_weg', time());
+    wp_send_json_success();
+});
+
+/* ------------------------------------------------------------------
+ * Vraag om een review in de WordPress-store (sinds 1.2.4)
+ * ------------------------------------------------------------------
+ * Alleen op de eigen instellingenpagina, vanaf twee projecten uit de app, voor
+ * iedereen met dezelfde tekst. Na een klik op een van de knoppen of het kruisje
+ * komt de vraag bij die gebruiker niet meer terug. Er gaat niets naar StudioBaris.
+ * ------------------------------------------------------------------ */
+
+/** Hoeveel projecten uit de app er op deze site staan (tot 2 tellen is genoeg). */
+function studiobaris_aantal_projecten() {
+    if (studiobaris_sync_toegestaan()) return (int) get_option('studiobaris_last_sync_count', 0);
+    // Zonder projectpagina's staan de projecten er via de shortcode of het blok.
+    $antwoord = studiobaris_api_get('projecten', array('limit' => 2), 'studiobaris_projects_' . md5(get_option('studiobaris_slug') . '_2'));
+    return isset($antwoord['projects']) && is_array($antwoord['projects']) ? count($antwoord['projects']) : 0;
+}
+
+function studiobaris_reviewvraag() {
+    if (!current_user_can('manage_options')) return;
+    if (get_user_meta(get_current_user_id(), 'studiobaris_reviewvraag_weg', true)) return;
+    if (studiobaris_aantal_projecten() < 2) return;
+    ?>
+        <div id="studiobaris-reviewvraag" style="position:relative;background:#fff;border:1px solid #dbe3ec;border-left:4px solid #C79A56;padding:16px 48px 16px 20px;margin:0 0 22px;max-width:822px;box-sizing:border-box">
+            <h2 style="margin:0 0 6px"><?php esc_html_e('What do you think of StudioBaris?', 'studiobaris'); ?></h2>
+            <p style="margin:0 0 12px"><?php esc_html_e('Your projects are on your site. Would you write an honest review in the WordPress plugin directory about how it works for you? It helps other tradespeople.', 'studiobaris'); ?></p>
+            <form method="post" action="<?php echo esc_url(admin_url('admin-post.php')); ?>" style="margin:0 0 10px">
+                <input type="hidden" name="action" value="studiobaris_reviewvraag_weg">
+                <?php wp_nonce_field('studiobaris_reviewvraag_weg'); ?>
+                <a href="https://wordpress.org/support/plugin/studiobaris/reviews/#new-post" target="_blank" rel="noopener" class="button button-primary" id="studiobaris-review-schrijven"><?php esc_html_e('Write a review', 'studiobaris'); ?></a>
+                <button type="submit" class="button"><?php esc_html_e('Do not show again', 'studiobaris'); ?></button>
+                <button type="submit" style="position:absolute;top:8px;right:8px;width:32px;height:32px;padding:0;border:0;background:none;cursor:pointer;color:#50575e" aria-label="<?php esc_attr_e('Do not show again', 'studiobaris'); ?>"><span class="dashicons dashicons-no-alt" aria-hidden="true"></span></button>
+            </form>
+            <p class="description" style="margin:0"><?php
+                esc_html_e('You need a free WordPress.org account for this. That is not the login of this website.', 'studiobaris');
+                echo ' ';
+                /* translators: %s: email address */
+                echo wp_kses(sprintf(__('Something not working well? Email %s.', 'studiobaris'), '<a href="mailto:info@studiobaris.nl">info@studiobaris.nl</a>'), array('a' => array('href' => true)));
+            ?></p>
+        </div>
+    <?php
+    // Wie de reviewpagina opent, krijgt de vraag ook niet meer. De knoppen werken zonder script.
+    wp_register_script('studiobaris-reviewvraag', false, array(), STUDIOBARIS_VERSION, true);
+    wp_enqueue_script('studiobaris-reviewvraag');
+    wp_add_inline_script('studiobaris-reviewvraag', '(function(){var k=document.getElementById("studiobaris-review-schrijven"),b=document.getElementById("studiobaris-reviewvraag");if(!k||!b)return;function weg(){var d=new FormData(b.querySelector("form"));fetch(' . wp_json_encode(admin_url('admin-ajax.php')) . ',{method:"POST",body:d,credentials:"same-origin",keepalive:true});setTimeout(function(){b.style.display="none";},300);}k.addEventListener("click",weg);k.addEventListener("auxclick",function(e){if(e.button===1)weg();});})();');
+}
+
+add_action('admin_post_studiobaris_reviewvraag_weg', function () {
+    check_admin_referer('studiobaris_reviewvraag_weg');
+    if (!current_user_can('manage_options')) wp_die(esc_html__('Sorry, you are not allowed to do that.', 'studiobaris'), '', array('response' => 403));
+    update_user_meta(get_current_user_id(), 'studiobaris_reviewvraag_weg', time());
+    wp_safe_redirect(admin_url('options-general.php?page=studiobaris'));
+    exit;
+});
+add_action('wp_ajax_studiobaris_reviewvraag_weg', function () {
+    check_ajax_referer('studiobaris_reviewvraag_weg');
+    if (!current_user_can('manage_options')) wp_send_json_error(null, 403);
+    update_user_meta(get_current_user_id(), 'studiobaris_reviewvraag_weg', time());
     wp_send_json_success();
 });
 

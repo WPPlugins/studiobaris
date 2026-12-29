@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: StudioBaris 1.2.3\n"
+"Project-Id-Version: StudioBaris 1.2.4\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/studiobaris\n"
 "POT-Creation-Date: 2026-12-15 08:56+0000\n"
 "Language: es_ES\n"
@@ -22,10 +22,6 @@ msgid ""
 msgstr ""
 "Muestra en tu propia web de WordPress, con cualquier tema, los proyectos y "
 "reseñas de clientes que publicas con la app de StudioBaris."
-
-#. Author of the plugin
-msgid "StudioBaris"
-msgstr "StudioBaris"
 
 #. Author URI of the plugin
 msgid "https://studiobaris.nl"
@@ -824,3 +820,49 @@ msgstr ""
 msgctxt "URL slug of the projects page"
 msgid "projects"
 msgstr "proyectos"
+
+#: includes/kern.php
+msgid "What do you think of StudioBaris?"
+msgstr "¿Qué te parece StudioBaris?"
+
+#: includes/kern.php
+msgid ""
+"Your projects are on your site. Would you write an honest review in the "
+"WordPress plugin directory about how it works for you? It helps other "
+"tradespeople."
+msgstr ""
+"Tus proyectos ya están en tu web. ¿Quieres escribir una reseña sincera en el"
+" directorio de plugins de WordPress? Ayuda a otros profesionales."
+
+#: includes/kern.php
+msgid "Write a review"
+msgstr "Escribir una reseña"
+
+#: includes/kern.php
+msgid "Do not show again"
+msgstr "No volver a mostrar"
+
+#: includes/kern.php
+msgid ""
+"You need a free WordPress.org account for this. That is not the login of "
+"this website."
+msgstr ""
+"Necesitas una cuenta gratuita de WordPress.org. No es el acceso de esta web."
+
+#. translators: %s: email address
+#: includes/kern.php
+#, php-format
+msgid "Something not working well? Email %s."
+msgstr "¿Algo no va bien? Escribe a %s."
+
+#: includes/kern.php
+msgid "Sorry, you are not allowed to do that."
+msgstr "No tienes permiso para hacer esto."
+
+#: includes/kern.php
+msgid "Stuck?"
+msgstr "¿Te has atascado?"
+
+#: includes/kern.php
+msgid "We will connect your site for you, free of charge. Send us a message."
+msgstr "Conectamos tu web gratis. Mándanos un mensaje."

@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: StudioBaris 1.2.3\n"
+"Project-Id-Version: StudioBaris 1.2.4\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/studiobaris\n"
 "POT-Creation-Date: 2026-12-15 08:56+0000\n"
 "Language: fr_FR\n"
@@ -22,10 +22,6 @@ msgid ""
 msgstr ""
 "Affiche sur votre propre site WordPress, avec n’importe quel thème, les "
 "projets et avis clients que vous publiez avec l’application StudioBaris."
-
-#. Author of the plugin
-msgid "StudioBaris"
-msgstr "StudioBaris"
 
 #. Author URI of the plugin
 msgid "https://studiobaris.nl"
@@ -826,3 +822,51 @@ msgstr ""
 msgctxt "URL slug of the projects page"
 msgid "projects"
 msgstr "projets"
+
+#: includes/kern.php
+msgid "What do you think of StudioBaris?"
+msgstr "Que pensez-vous de StudioBaris ?"
+
+#: includes/kern.php
+msgid ""
+"Your projects are on your site. Would you write an honest review in the "
+"WordPress plugin directory about how it works for you? It helps other "
+"tradespeople."
+msgstr ""
+"Vos projets sont sur votre site. Voulez-vous donner un avis honnête dans le "
+"répertoire des extensions WordPress ? Cela aide d’autres artisans."
+
+#: includes/kern.php
+msgid "Write a review"
+msgstr "Écrire un avis"
+
+#: includes/kern.php
+msgid "Do not show again"
+msgstr "Ne plus afficher"
+
+#: includes/kern.php
+msgid ""
+"You need a free WordPress.org account for this. That is not the login of "
+"this website."
+msgstr ""
+"Il vous faut un compte WordPress.org gratuit. Ce n’est pas l’identifiant de "
+"ce site."
+
+#. translators: %s: email address
+#: includes/kern.php
+#, php-format
+msgid "Something not working well? Email %s."
+msgstr "Quelque chose ne va pas ? Écrivez à %s."
+
+#: includes/kern.php
+msgid "Sorry, you are not allowed to do that."
+msgstr "Vous n’avez pas les droits pour faire cela."
+
+#: includes/kern.php
+msgid "Stuck?"
+msgstr "Vous êtes bloqué ?"
+
+#: includes/kern.php
+msgid "We will connect your site for you, free of charge. Send us a message."
+msgstr ""
+"Nous connectons votre site pour vous, gratuitement. Envoyez-nous un message."
