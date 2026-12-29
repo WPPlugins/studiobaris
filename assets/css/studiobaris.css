@@ -1,0 +1,84 @@
+/* Basis + reset — alles binnen .studiobaris-root, zodat het thema niet naar binnen lekt */
+.studiobaris-root{box-sizing:border-box;text-align:left;line-height:1.5;color:#334155;font-family:inherit;max-width:100%}
+.studiobaris-root *,.studiobaris-root *::before,.studiobaris-root *::after{box-sizing:border-box}
+.studiobaris-root article,.studiobaris-root figure,.studiobaris-root h3,.studiobaris-root p,.studiobaris-root blockquote{margin:0;padding:0;border:0;background:none}
+.studiobaris-root h3{font-weight:700;text-transform:none;letter-spacing:normal;font-family:inherit}
+.studiobaris-root a{text-decoration:none;box-shadow:none}
+.studiobaris-root img{max-width:100%;border:0;border-radius:0}
+.studiobaris-root button{margin:0;font:inherit;text-transform:none;letter-spacing:normal;background:none;border:0}
+.studiobaris-root cite{font-style:normal}
+
+.studiobaris-root .studiobaris-empty{padding:1rem;color:#64748B;font-style:italic;text-align:center}
+.studiobaris-root .studiobaris-projects.studiobaris-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:1.25rem;margin:1rem 0}
+.studiobaris-root .studiobaris-projects.studiobaris-grid > *{flex:1 1 260px;max-width:360px;min-width:0}
+.studiobaris-root .studiobaris-projects.studiobaris-list{display:flex;flex-direction:column;gap:1.5rem;margin:1rem 0}
+.studiobaris-root .studiobaris-project{background:#fff;border:1px solid #E5E7EB;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.studiobaris-root .studiobaris-projects.studiobaris-list .studiobaris-project{flex-direction:row;align-items:stretch}
+
+/* Voor/Na duo */
+.studiobaris-root .studiobaris-voorna{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:2px;background:#F1F5F9}
+.studiobaris-root .studiobaris-projects.studiobaris-list .studiobaris-voorna{flex:0 0 320px}
+.studiobaris-root .studiobaris-fase{position:relative;aspect-ratio:1/1;overflow:hidden;margin:0}
+.studiobaris-root .studiobaris-fase img{width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in;transition:transform .25s ease;max-width:none;border-radius:0}
+.studiobaris-root .studiobaris-fase img:hover{transform:scale(1.03)}
+.studiobaris-root .studiobaris-fase-label{position:absolute;top:.6rem;left:.6rem;background:rgba(0,0,0,0.78);color:#fff;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;padding:5px 11px;border-radius:999px;z-index:2;pointer-events:none}
+
+/* Body */
+.studiobaris-root .studiobaris-body{padding:1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.4rem}
+.studiobaris-root .studiobaris-title{margin:0;font-size:1.15rem;font-weight:700;color:#1A2E40;line-height:1.3}
+.studiobaris-root .studiobaris-loc{font-size:.85rem;color:#64748B}
+.studiobaris-root .studiobaris-text{font-size:.95rem;line-height:1.55;color:#334155;margin-top:.3rem}
+
+/* Extra foto-rijen */
+.studiobaris-root .studiobaris-extra{margin-top:1rem;border-top:1px solid #F1F5F9;padding-top:.8rem;display:flex;flex-direction:column;gap:.6rem}
+.studiobaris-root .studiobaris-extra-rij{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.studiobaris-root .studiobaris-extra-label{font-size:.7rem;color:#64748B;text-transform:uppercase;letter-spacing:.12em;font-weight:600;margin-right:4px}
+.studiobaris-root .studiobaris-extra-rij img{width:64px;height:64px;object-fit:cover;border-radius:8px;cursor:zoom-in;transition:transform .2s ease;max-width:none}
+.studiobaris-root .studiobaris-extra-rij img:hover{transform:scale(1.06)}
+
+/* Compacte kaarten (homepage) */
+.studiobaris-root .studiobaris-compact-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.25rem;margin:1rem 0}
+.studiobaris-root .studiobaris-compact-card{display:block;background:#fff;border:1px solid #E5E7EB;border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .2s ease,box-shadow .2s ease}
+.studiobaris-root a.studiobaris-compact-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px -10px rgba(26,46,64,.3)}
+.studiobaris-root .studiobaris-compact-photo{aspect-ratio:4/3;overflow:hidden;background:#F1F5F9}
+.studiobaris-root .studiobaris-compact-photo img{width:100%;height:100%;object-fit:cover;display:block;max-width:none;border-radius:0}
+.studiobaris-root .studiobaris-compact-body{padding:.9rem 1.1rem 1.1rem}
+.studiobaris-root .studiobaris-compact-title{margin:0;font-size:1.05rem;font-weight:700;color:#1A2E40;line-height:1.3}
+.studiobaris-root .studiobaris-compact-sub{margin-top:.2rem;font-size:.85rem;color:#64748B}
+
+/* Reviews */
+/* Reviews: kaarten naast elkaar, even hoog, horizontaal scrollen (15 dec 2026) */
+.studiobaris-root .studiobaris-schuif{position:relative;margin:1rem 0}
+.studiobaris-root .studiobaris-schuif .studiobaris-schuif-rij{display:flex;gap:1rem;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;-ms-overflow-style:none;padding:.25rem .1rem;margin:0}
+.studiobaris-root .studiobaris-schuif .studiobaris-schuif-rij::-webkit-scrollbar{display:none}
+.studiobaris-root .studiobaris-schuif .studiobaris-schuif-rij > *{flex:0 0 min(300px,85%);scroll-snap-align:start}
+.studiobaris-root .studiobaris-pijl{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:40px;height:40px;border-radius:50%;border:1px solid #E5E7EB;background:#fff;color:#1A2E40;font-size:26px;line-height:1;padding:0 0 3px;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.studiobaris-root .studiobaris-pijl[hidden]{display:none}
+.studiobaris-root .studiobaris-pijl:hover{background:#F8FAFC}
+.studiobaris-root .studiobaris-pijl-vorige{left:-12px}
+.studiobaris-root .studiobaris-pijl-volgende{right:-12px}
+@media (max-width:600px){.studiobaris-root .studiobaris-pijl-vorige{left:4px}.studiobaris-root .studiobaris-pijl-volgende{right:4px}}
+.studiobaris-root .studiobaris-review{display:flex;flex-direction:column;background:#fff;border:1px solid #E5E7EB;border-radius:14px;padding:1.2rem 1.3rem;margin:0;box-sizing:border-box}
+.studiobaris-root .studiobaris-stars{color:#F7B05B;font-size:1.05rem;letter-spacing:.1em;line-height:1;margin:0 0 .75rem}
+.studiobaris-root .studiobaris-quote{flex:1 1 auto;margin:0 0 1rem;padding:0 0 0 .9rem;border-left:3px solid #F7B05B;font-style:italic;color:#334155;font-size:.95rem;line-height:1.6;quotes:none}
+.studiobaris-root .studiobaris-quote::before,.studiobaris-root .studiobaris-quote::after{content:none}
+.studiobaris-root .studiobaris-review-voet{display:flex;justify-content:space-between;align-items:baseline;gap:.75rem;margin-top:auto;font-size:.85rem;line-height:1.3}
+.studiobaris-root .studiobaris-author{font-style:normal;font-weight:600;color:#1A2E40;font-size:.85rem}
+.studiobaris-root .studiobaris-datum{color:#64748B;font-size:.8rem;white-space:nowrap}
+
+/* Lichtbak — hangt aan <body>, dus bewust NIET onder .studiobaris-root, maar wel afgeschermd */
+.studiobaris-lightbox{position:fixed;inset:0;background:rgba(0,0,0,0.92);display:none;z-index:99999;align-items:center;justify-content:center;padding:2rem;cursor:zoom-out;box-sizing:border-box}
+.studiobaris-lightbox *{box-sizing:border-box}
+.studiobaris-lightbox.is-active{display:flex}
+.studiobaris-lightbox img{max-width:100%;max-height:100%;object-fit:contain;border-radius:6px;box-shadow:0 10px 50px rgba(0,0,0,0.5)}
+.studiobaris-lightbox-close{position:absolute;top:1rem;right:1rem;background:rgba(255,255,255,0.18);color:#fff;border:none;border-radius:50%;width:46px;height:46px;font-size:1.6rem;cursor:pointer;line-height:1;display:flex;align-items:center;justify-content:center}
+.studiobaris-lightbox-close:hover{background:rgba(255,255,255,0.3)}
+.studiobaris-lightbox-prev,.studiobaris-lightbox-next{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,0.18);color:#fff;border:none;border-radius:50%;width:52px;height:52px;font-size:2rem;cursor:pointer;line-height:1;display:flex;align-items:center;justify-content:center}
+.studiobaris-lightbox-prev{left:1rem}
+.studiobaris-lightbox-next{right:1rem}
+.studiobaris-lightbox-prev:hover,.studiobaris-lightbox-next:hover{background:rgba(255,255,255,0.3)}
+@media(max-width:480px){.studiobaris-lightbox-prev,.studiobaris-lightbox-next{width:42px;height:42px;font-size:1.5rem}.studiobaris-lightbox-prev{left:.4rem}.studiobaris-lightbox-next{right:.4rem}}
+@media (max-width:600px){
+  .studiobaris-root .studiobaris-projects.studiobaris-list .studiobaris-project{flex-direction:column}
+  .studiobaris-root .studiobaris-projects.studiobaris-list .studiobaris-voorna{flex:0 0 auto}
+}

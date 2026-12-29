@@ -1,0 +1,726 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: StudioBaris 1.2.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/studiobaris\n"
+"POT-Creation-Date: 2026-12-15 08:56+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: studiobaris\n"
+
+#. Plugin Name of the plugin
+msgid "StudioBaris"
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"Show the projects and customer reviews you post with the StudioBaris app on "
+"your own WordPress site, on any theme."
+msgstr ""
+
+#. Author of the plugin
+msgid "StudioBaris"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://studiobaris.nl"
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"Two versions of the StudioBaris plugin are active. Deactivate one of them. "
+"Your projects stay on your site."
+msgstr ""
+
+#: studiobaris.php
+msgid "Settings"
+msgstr ""
+
+#: studiobaris.php
+msgid "Connect this site to StudioBaris to show your projects and reviews."
+msgstr ""
+
+#: studiobaris.php
+msgid "Connect to StudioBaris"
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"This site shows projects and customer reviews through StudioBaris "
+"(studiobaris.nl). Visitors load the photos directly from the StudioBaris "
+"storage (Supabase, Frankfurt, Germany), which processes their IP address."
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"Customers who write a review do so on a StudioBaris page. Their first name, "
+"rating and text are shown on this site. StudioBaris processes this data on "
+"behalf of this business."
+msgstr ""
+
+#: studiobaris.php
+msgid "StudioBaris settings"
+msgstr ""
+
+#: studiobaris.php
+msgid "Your account has been created and this site is connected."
+msgstr ""
+
+#: studiobaris.php
+msgid "Check your email for the link to the app."
+msgstr ""
+
+#: studiobaris.php
+msgid "Test server:"
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"this site talks to %s instead of app.studiobaris.nl (set in wp-config.php)."
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"Connect your WordPress site to StudioBaris. Your projects and reviews from "
+"the app then appear on your site, on a projects page and with the "
+"<code>[studiobaris-projecten]</code> and <code>[studiobaris-reviews]</code> "
+"shortcodes."
+msgstr ""
+
+#: studiobaris.php
+msgid "No StudioBaris account yet?"
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"Create one in one click. This site is connected right away and your projects"
+" page is set up. Free: 3 projects and 3 reviews on your site. Want more? You"
+" activate a subscription in the app."
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"Not working? StudioBaris can help. We send your name, business name, email "
+"address, the address of this site and the reason the check failed, and we "
+"reply by email."
+msgstr ""
+
+#: studiobaris.php
+msgid "Ask StudioBaris for help"
+msgstr ""
+
+#: studiobaris.php
+msgid "Thanks. StudioBaris has your request and will reply to %s."
+msgstr ""
+
+#: studiobaris.php
+msgid "Your first name"
+msgstr ""
+
+#: studiobaris.php
+msgid "Your business name"
+msgstr ""
+
+#: studiobaris.php
+msgid "Email address"
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"I agree to the <a href=\"%1$s\" target=\"_blank\" rel=\"noopener\">terms of "
+"use</a> and the <a href=\"%2$s\" target=\"_blank\" rel=\"noopener\">data "
+"processing agreement</a>, and to the <a href=\"%3$s\" target=\"_blank\" "
+"rel=\"noopener\">privacy policy</a>."
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"We send your name, business name, email address and the address of this site"
+" (%s) to StudioBaris. StudioBaris then briefly checks with this site that "
+"the request really comes from here."
+msgstr ""
+
+#: studiobaris.php
+msgid "Create my StudioBaris account"
+msgstr ""
+
+#: studiobaris.php
+msgid "Already have an account? Connect with your slug and key"
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"For example after reinstalling the plugin, or when your account was made in "
+"the app. Log in to the app, open \"Connect your website\" and copy your slug"
+" and key from there."
+msgstr ""
+
+#: studiobaris.php
+msgid "Open \"Connect your website\" in the app"
+msgstr ""
+
+#: studiobaris.php
+msgid "Connect"
+msgstr ""
+
+#: studiobaris.php
+msgid "QR code for the StudioBaris app"
+msgstr ""
+
+#: studiobaris.php
+msgid "Put the StudioBaris app on your phone"
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"With the app you post your jobs and collect reviews right from the job site."
+" They then appear on this website by themselves."
+msgstr ""
+
+#: studiobaris.php
+msgid "Scan the QR code with your phone"
+msgstr ""
+
+#: studiobaris.php
+msgid "log in, and choose \"Add to Home Screen\"."
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"iPhone: Share button, then \"Add to Home Screen\". Android: menu (three "
+"dots), then \"Add to Home screen\"."
+msgstr ""
+
+#: studiobaris.php
+msgid "Open the app"
+msgstr ""
+
+#: studiobaris.php
+msgid "Project pages"
+msgstr ""
+
+#: studiobaris.php
+msgid "Turn every job from the app into its own project page"
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"Off = only show projects through the shortcodes. No project pages are "
+"created then."
+msgstr ""
+
+#: studiobaris.php
+msgid "StudioBaris credit"
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"Show a small line at the bottom of your site: \"Projects and reviews via "
+"StudioBaris\"."
+msgstr ""
+
+#: studiobaris.php
+msgid "Off by default. You decide."
+msgstr ""
+
+#: studiobaris.php
+msgid "Projects page"
+msgstr ""
+
+#: studiobaris.php
+msgid "Connected domain"
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"The domain the plugin sends to StudioBaris. It must match the domain "
+"registered for your account."
+msgstr ""
+
+#: studiobaris.php
+msgid "Shortcodes"
+msgstr ""
+
+#: studiobaris.php
+msgid "latest 12 projects with before and after photos."
+msgstr ""
+
+#: studiobaris.php
+msgid "your own number (max 50)."
+msgstr ""
+
+#: studiobaris.php
+msgid "or"
+msgstr ""
+
+#: studiobaris.php
+msgid "latest 5 reviews that customers chose to place on the website."
+msgstr ""
+
+#: studiobaris.php
+msgid "your own number."
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"Your 3 latest projects and your reviews are shown at the bottom of your "
+"homepage."
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"Want your 3 latest projects and your reviews on your homepage? Add a "
+"<strong>Shortcode</strong> block there with <code>[studiobaris-projecten "
+"limit=\"3\" view=\"compact\"]</code> and one with <code>[studiobaris-reviews"
+" limit=\"50\"]</code>. If that does not work, send us a message through the "
+"app."
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"You already have a page %1$s, built with a page builder. We have not changed"
+" it. Add a <strong>Shortcode</strong> block to it with %2$s to show your "
+"projects."
+msgstr ""
+
+#: studiobaris.php
+msgid "Clear cache"
+msgstr ""
+
+#: studiobaris.php
+msgid "Data is cached for 5 minutes. Not seeing your latest projects?"
+msgstr ""
+
+#: studiobaris.php
+msgid "Status"
+msgstr ""
+
+#: studiobaris.php
+msgid "Account slug"
+msgstr ""
+
+#: studiobaris.php
+msgid "e.g. smith-builders"
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"The unique name of your business in StudioBaris. You find it in the app "
+"under \"Connect your website\"."
+msgstr ""
+
+#: studiobaris.php
+msgid "License key"
+msgstr ""
+
+#: studiobaris.php
+msgid "48 characters, only for your site"
+msgstr ""
+
+#: studiobaris.php
+msgid "Show"
+msgstr ""
+
+#: studiobaris.php
+msgid "The personal key for this website. It is linked to this domain."
+msgstr ""
+
+#: studiobaris.php
+msgid "Fill in both the slug and the license key."
+msgstr ""
+
+#: studiobaris.php
+msgid "Connection failed:"
+msgstr ""
+
+#: studiobaris.php
+msgid "Connected to StudioBaris as"
+msgstr ""
+
+#: studiobaris.php
+msgid "The slug is missing."
+msgstr ""
+
+#: studiobaris.php
+msgid "The domain could not be determined."
+msgstr ""
+
+#: studiobaris.php
+msgid "The license key does not match this slug."
+msgstr ""
+
+#: studiobaris.php
+msgid "No account found for this slug."
+msgstr ""
+
+#: studiobaris.php
+msgid "This domain is not registered for this account."
+msgstr ""
+
+#: studiobaris.php
+msgid "Could not connect to StudioBaris."
+msgstr ""
+
+#: studiobaris.php
+msgid "Cache cleared."
+msgstr ""
+
+#: studiobaris.php
+msgid "only visible to administrators"
+msgstr ""
+
+#: studiobaris.php
+msgid "No projects to show yet."
+msgstr ""
+
+#: studiobaris.php
+msgid "Before"
+msgstr ""
+
+#: studiobaris.php
+msgid "Before the job"
+msgstr ""
+
+#: studiobaris.php
+msgid "During"
+msgstr ""
+
+#: studiobaris.php
+msgid "During the job"
+msgstr ""
+
+#: studiobaris.php
+msgid "After"
+msgstr ""
+
+#: studiobaris.php
+msgid "After the job"
+msgstr ""
+
+#: studiobaris.php
+msgid "More before"
+msgstr ""
+
+#: studiobaris.php
+msgid "More after"
+msgstr ""
+
+#: studiobaris.php
+msgid "View this project"
+msgstr ""
+
+#: studiobaris.php
+msgid "No reviews to show yet."
+msgstr ""
+
+#: studiobaris.php
+msgid "Close"
+msgstr ""
+
+#: studiobaris.php
+msgid "Previous"
+msgstr ""
+
+#: studiobaris.php
+msgid "Next"
+msgstr ""
+
+#: studiobaris.php
+msgid "StudioBaris projects"
+msgstr ""
+
+#: studiobaris.php
+msgid "Shows your StudioBaris projects with before and after photos."
+msgstr ""
+
+#: studiobaris.php
+msgid "Projects"
+msgstr ""
+
+#: studiobaris.php
+msgid "Number"
+msgstr ""
+
+#: studiobaris.php
+msgid "Layout"
+msgstr ""
+
+#: studiobaris.php
+msgid "Grid"
+msgstr ""
+
+#: studiobaris.php
+msgid "List"
+msgstr ""
+
+#: studiobaris.php
+msgid "Style"
+msgstr ""
+
+#: studiobaris.php
+msgid "Full (before/after)"
+msgstr ""
+
+#: studiobaris.php
+msgid "Compact"
+msgstr ""
+
+#: studiobaris.php
+msgid "StudioBaris reviews"
+msgstr ""
+
+#: studiobaris.php
+msgid "Shows your StudioBaris reviews."
+msgstr ""
+
+#: studiobaris.php
+msgid "Reviews"
+msgstr ""
+
+#: studiobaris.php
+msgid "Every 10 minutes (StudioBaris)"
+msgstr ""
+
+#: studiobaris.php
+msgid "Job"
+msgstr ""
+
+#: studiobaris.php
+msgid "%1$s in %2$s"
+msgstr ""
+
+#: studiobaris.php
+msgid "More photos of this job"
+msgstr ""
+
+#: studiobaris.php
+msgid "Project"
+msgstr ""
+
+#: studiobaris.php
+msgid "All projects"
+msgstr ""
+
+#: studiobaris.php
+msgid "Edit project"
+msgstr ""
+
+#: studiobaris.php
+msgid "View project"
+msgstr ""
+
+#: studiobaris.php
+msgid "Search projects"
+msgstr ""
+
+#: studiobaris.php
+msgid "No projects yet"
+msgstr ""
+
+#: studiobaris.php
+msgid "Jobs from the StudioBaris app"
+msgstr ""
+
+#: studiobaris.php
+msgid "Get in touch"
+msgstr ""
+
+#: studiobaris.php
+msgid "Project (StudioBaris)"
+msgstr ""
+
+#: studiobaris.php
+msgid "Single project page from the StudioBaris app."
+msgstr ""
+
+#: studiobaris.php
+msgid "Where should your projects go?"
+msgstr ""
+
+#: studiobaris.php
+msgid "Create a new page"
+msgstr ""
+
+#: studiobaris.php
+msgid "Name of the new page"
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"Already have a page for your work? Choose it; otherwise we create a new page"
+" with this name. The address follows the name."
+msgstr ""
+
+#: studiobaris.php
+msgid "A selection of our work. Click a project for the photos and the story."
+msgstr ""
+
+#: studiobaris.php
+msgid "What customers say"
+msgstr ""
+
+#: studiobaris.php
+msgid "Recent projects"
+msgstr ""
+
+#: studiobaris.php
+msgid "Project pages are off. Projects only appear through the shortcodes."
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"Fill in the slug and license key above and save. The plugin then turns every"
+" job into its own project page."
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"Your theme already has its own 'project' type (for example a portfolio). We "
+"do not write into it; use the shortcodes to show your projects."
+msgstr ""
+
+#: studiobaris.php
+msgid "Your projects are on"
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"Go to <strong>Appearance &rarr; Editor &rarr; Navigation</strong>, open your"
+" menu, click <strong>+</strong> and choose your projects page. Then click "
+"<strong>Save</strong>."
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"Go to <strong>Appearance &rarr; Menus</strong>, tick your projects page "
+"under <strong>Pages</strong> on the left, click <strong>Add to Menu</strong>"
+" and then <strong>Save Menu</strong>. No menu on your site yet? Under "
+"<strong>Menu Settings</strong> at the bottom, tick the place where the menu "
+"should go (usually \"Primary\" or \"Header\")."
+msgstr ""
+
+#: studiobaris.php
+msgid "Tip: add your projects to your menu."
+msgstr ""
+
+#: studiobaris.php
+msgid "The plugin creates the page but does not add it to your menu."
+msgstr ""
+
+#: studiobaris.php
+msgid "Go to your menu"
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"Project pages are off (see the setting above). You can show your projects "
+"with <code>[studiobaris-projecten]</code>."
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"This theme has its own project type. To leave your portfolio alone, "
+"StudioBaris creates no project pages here. Use <code>[studiobaris-"
+"projecten]</code> to show your projects."
+msgstr ""
+
+#: studiobaris.php
+msgid "%d removed."
+msgstr ""
+
+#: studiobaris.php
+msgid "Sync error:"
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"Every job from the app automatically becomes a real project page (with its "
+"own address, photos and text). This runs by itself every 10 minutes."
+msgstr ""
+
+#: studiobaris.php
+msgid "Last sync: %1$s, %2$d projects."
+msgstr ""
+
+#: studiobaris.php
+msgid "Sync now"
+msgstr ""
+
+#: studiobaris.php
+msgid "No access."
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"Fill in your first name, business name and email address and agree to the "
+"terms."
+msgstr ""
+
+#: studiobaris.php
+msgid "StudioBaris cannot be reached right now. Please try again shortly."
+msgstr ""
+
+#: studiobaris.php
+msgid "Signing up did not work. Please try again shortly."
+msgstr ""
+
+#: studiobaris.php
+msgid "Your request could not be sent. Email us at info@studiobaris.nl."
+msgstr ""
+
+#: studiobaris.php
+msgid "Note: your security plugin is blocking the StudioBaris app."
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"All-In-One Security blocks requests from outside. New projects then only "
+"appear on your site after up to 10 minutes."
+msgstr ""
+
+#: studiobaris.php
+msgid ""
+"Fix: go to <strong>AIOS &rarr; Firewall &rarr; PHP rules &rarr; WP REST "
+"API</strong>, turn on the switch for <strong>studiobaris</strong> under "
+"<strong>Allowlisted REST routes</strong> and click <strong>Save PHP firewall"
+" settings</strong>."
+msgstr ""
+
+#: studiobaris.php
+msgid "Go to that setting"
+msgstr ""
+
+#: studiobaris.php
+msgid "Projects and reviews via %s"
+msgstr ""
+
+#: studiobaris.php
+msgid "Sync done: %d project page updated."
+msgid_plural "Sync done: %d project pages updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/kern.php
+msgid "The license key is missing."
+msgstr ""
+
+#: includes/kern.php
+msgid "StudioBaris has a problem right now. Please try again later."
+msgstr ""
+
+#: includes/kern.php
+msgid "Unknown error."
+msgstr ""
+
+#: includes/kern.php
+msgid ""
+"These reviews come from customers who received a personal link after their "
+"job. The business cannot choose, change or remove reviews. Not all reviews "
+"may be shown here."
+msgstr ""
+
+#: includes/kern.php
+msgctxt "URL slug of the projects page"
+msgid "projects"
+msgstr ""

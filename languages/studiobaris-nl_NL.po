@@ -1,0 +1,815 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: StudioBaris 1.2.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/studiobaris\n"
+"POT-Creation-Date: 2026-12-15 08:56+0000\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: studiobaris\n"
+
+#. Plugin Name of the plugin
+msgid "StudioBaris"
+msgstr "StudioBaris"
+
+#. Description of the plugin
+msgid ""
+"Show the projects and customer reviews you post with the StudioBaris app on "
+"your own WordPress site, on any theme."
+msgstr ""
+"Toon de projecten en klantreviews die je met de StudioBaris-app plaatst op "
+"je eigen WordPress-site, op elk thema."
+
+#. Author of the plugin
+msgid "StudioBaris"
+msgstr "StudioBaris"
+
+#. Author URI of the plugin
+msgid "https://studiobaris.nl"
+msgstr "https://studiobaris.nl"
+
+#: studiobaris.php
+msgid ""
+"Two versions of the StudioBaris plugin are active. Deactivate one of them. "
+"Your projects stay on your site."
+msgstr ""
+"Er staan twee versies van de StudioBaris-plugin aan. Zet er één uit. Je "
+"projecten blijven op je site staan."
+
+#: studiobaris.php
+msgid "Settings"
+msgstr "Instellingen"
+
+#: studiobaris.php
+msgid "Connect this site to StudioBaris to show your projects and reviews."
+msgstr "Koppel deze site aan StudioBaris om je projecten en reviews te tonen."
+
+#: studiobaris.php
+msgid "Connect to StudioBaris"
+msgstr "Koppel aan StudioBaris"
+
+#: studiobaris.php
+msgid ""
+"This site shows projects and customer reviews through StudioBaris "
+"(studiobaris.nl). Visitors load the photos directly from the StudioBaris "
+"storage (Supabase, Frankfurt, Germany), which processes their IP address."
+msgstr ""
+"Deze site toont projecten en klantreviews via StudioBaris (studiobaris.nl). "
+"Bezoekers laden daarbij foto's rechtstreeks van de opslag van StudioBaris "
+"(Supabase, Frankfurt). Daarbij wordt hun IP-adres verwerkt."
+
+#: studiobaris.php
+msgid ""
+"Customers who write a review do so on a StudioBaris page. Their first name, "
+"rating and text are shown on this site. StudioBaris processes this data on "
+"behalf of this business."
+msgstr ""
+"Klanten die een review schrijven, doen dat op een pagina van StudioBaris. "
+"Hun voornaam, sterren en tekst worden op deze site getoond. StudioBaris "
+"verwerkt deze gegevens in opdracht van dit bedrijf."
+
+#: studiobaris.php
+msgid "StudioBaris settings"
+msgstr "StudioBaris-instellingen"
+
+#: studiobaris.php
+msgid "Your account has been created and this site is connected."
+msgstr "Je account is aangemaakt en deze site is gekoppeld."
+
+#: studiobaris.php
+msgid "Check your email for the link to the app."
+msgstr "Check je mail voor de link naar de app."
+
+#: studiobaris.php
+msgid "Test server:"
+msgstr "Testserver:"
+
+#: studiobaris.php
+msgid ""
+"this site talks to %s instead of app.studiobaris.nl (set in wp-config.php)."
+msgstr ""
+"deze site praat met %s in plaats van app.studiobaris.nl (ingesteld in wp-"
+"config.php)."
+
+#: studiobaris.php
+msgid ""
+"Connect your WordPress site to StudioBaris. Your projects and reviews from "
+"the app then appear on your site, on a projects page and with the "
+"<code>[studiobaris-projecten]</code> and <code>[studiobaris-reviews]</code> "
+"shortcodes."
+msgstr ""
+"Koppel je WordPress-site aan StudioBaris. Je projecten en reviews uit de app"
+" komen dan op je site, op een projectenpagina en met de shortcodes "
+"<code>[studiobaris-projecten]</code> en <code>[studiobaris-reviews]</code>."
+
+#: studiobaris.php
+msgid "No StudioBaris account yet?"
+msgstr "Nog geen StudioBaris-account?"
+
+#: studiobaris.php
+msgid ""
+"Create one in one click. This site is connected right away and your projects"
+" page is set up. Free: 3 projects and 3 reviews on your site. Want more? You"
+" activate a subscription in the app."
+msgstr ""
+"Maak er in één klik een aan. Deze site wordt meteen gekoppeld en je "
+"projectenpagina wordt klaargezet. Gratis: 3 projecten en 3 reviews op je "
+"site. Wil je meer? Dan activeer je een abonnement in de app."
+
+#: studiobaris.php
+msgid ""
+"Not working? StudioBaris can help. We send your name, business name, email "
+"address, the address of this site and the reason the check failed, and we "
+"reply by email."
+msgstr ""
+"Lukt het niet? StudioBaris helpt je. We sturen je naam, bedrijfsnaam, "
+"e-mailadres, het adres van deze site en de reden dat de controle mislukte, "
+"en we mailen je terug."
+
+#: studiobaris.php
+msgid "Ask StudioBaris for help"
+msgstr "Vraag StudioBaris om hulp"
+
+#: studiobaris.php
+msgid "Thanks. StudioBaris has your request and will reply to %s."
+msgstr "Bedankt. StudioBaris heeft je vraag en mailt je terug op %s."
+
+#: studiobaris.php
+msgid "Your first name"
+msgstr "Je voornaam"
+
+#: studiobaris.php
+msgid "Your business name"
+msgstr "Naam van je bedrijf"
+
+#: studiobaris.php
+msgid "Email address"
+msgstr "E-mailadres"
+
+#: studiobaris.php
+msgid ""
+"I agree to the <a href=\"%1$s\" target=\"_blank\" rel=\"noopener\">terms of "
+"use</a> and the <a href=\"%2$s\" target=\"_blank\" rel=\"noopener\">data "
+"processing agreement</a>, and to the <a href=\"%3$s\" target=\"_blank\" "
+"rel=\"noopener\">privacy policy</a>."
+msgstr ""
+"Ik ga akkoord met de <a href=\"%1$s\" target=\"_blank\" "
+"rel=\"noopener\">gebruiksvoorwaarden</a> en de <a href=\"%2$s\" "
+"target=\"_blank\" rel=\"noopener\">verwerkersovereenkomst</a>, en met de <a "
+"href=\"%3$s\" target=\"_blank\" rel=\"noopener\">privacyverklaring</a>."
+
+#: studiobaris.php
+msgid ""
+"We send your name, business name, email address and the address of this site"
+" (%s) to StudioBaris. StudioBaris then briefly checks with this site that "
+"the request really comes from here."
+msgstr ""
+"We sturen je naam, bedrijfsnaam, e-mailadres en het adres van deze site (%s)"
+" naar StudioBaris. StudioBaris controleert daarna kort bij deze site of de "
+"aanvraag echt van hier komt."
+
+#: studiobaris.php
+msgid "Create my StudioBaris account"
+msgstr "Maak mijn StudioBaris-account aan"
+
+#: studiobaris.php
+msgid "Already have an account? Connect with your slug and key"
+msgstr "Heb je al een account? Koppel met je slug en sleutel"
+
+#: studiobaris.php
+msgid ""
+"For example after reinstalling the plugin, or when your account was made in "
+"the app. Log in to the app, open \"Connect your website\" and copy your slug"
+" and key from there."
+msgstr ""
+"Bijvoorbeeld na het opnieuw installeren van de plugin, of als je account in "
+"de app is gemaakt. Log in op de app, open \"Je website koppelen\" en kopieer"
+" daar je slug en sleutel."
+
+#: studiobaris.php
+msgid "Open \"Connect your website\" in the app"
+msgstr "Open \"Je website koppelen\" in de app"
+
+#: studiobaris.php
+msgid "Connect"
+msgstr "Koppelen"
+
+#: studiobaris.php
+msgid "QR code for the StudioBaris app"
+msgstr "QR-code naar de StudioBaris-app"
+
+#: studiobaris.php
+msgid "Put the StudioBaris app on your phone"
+msgstr "Zet de StudioBaris-app op je telefoon"
+
+#: studiobaris.php
+msgid ""
+"With the app you post your jobs and collect reviews right from the job site."
+" They then appear on this website by themselves."
+msgstr ""
+"Met de app plaats je klussen en verzamel je reviews vanaf de bouwplaats. Ze "
+"verschijnen daarna vanzelf op deze website."
+
+#: studiobaris.php
+msgid "Scan the QR code with your phone"
+msgstr "Scan de QR-code met je telefoon"
+
+#: studiobaris.php
+msgid "log in, and choose \"Add to Home Screen\"."
+msgstr "log in, en kies \"Toevoegen aan beginscherm\"."
+
+#: studiobaris.php
+msgid ""
+"iPhone: Share button, then \"Add to Home Screen\". Android: menu (three "
+"dots), then \"Add to Home screen\"."
+msgstr ""
+"iPhone: Deel-knop, dan \"Zet op beginscherm\". Android: menu (drie puntjes),"
+" dan \"Toevoegen aan startscherm\"."
+
+#: studiobaris.php
+msgid "Open the app"
+msgstr "Open de app"
+
+#: studiobaris.php
+msgid "Project pages"
+msgstr "Projectpagina's"
+
+#: studiobaris.php
+msgid "Turn every job from the app into its own project page"
+msgstr "Maak van elke klus uit de app een eigen projectpagina"
+
+#: studiobaris.php
+msgid ""
+"Off = only show projects through the shortcodes. No project pages are "
+"created then."
+msgstr ""
+"Uit = alleen tonen via de shortcodes. Er worden dan geen projectpagina's "
+"aangemaakt."
+
+#: studiobaris.php
+msgid "StudioBaris credit"
+msgstr "Vermelding StudioBaris"
+
+#: studiobaris.php
+msgid ""
+"Show a small line at the bottom of your site: \"Projects and reviews via "
+"StudioBaris\"."
+msgstr ""
+"Toon een klein regeltje onderaan je site: \"Projecten en reviews via "
+"StudioBaris\"."
+
+#: studiobaris.php
+msgid "Off by default. You decide."
+msgstr "Staat standaard uit. Jij beslist."
+
+#: studiobaris.php
+msgid "Projects page"
+msgstr "Projectenpagina"
+
+#: studiobaris.php
+msgid "Connected domain"
+msgstr "Gekoppeld domein"
+
+#: studiobaris.php
+msgid ""
+"The domain the plugin sends to StudioBaris. It must match the domain "
+"registered for your account."
+msgstr ""
+"Dit is het domein dat de plugin meestuurt naar StudioBaris. Het moet "
+"overeenkomen met het domein van je account."
+
+#: studiobaris.php
+msgid "Shortcodes"
+msgstr "Shortcodes"
+
+#: studiobaris.php
+msgid "latest 12 projects with before and after photos."
+msgstr "laatste 12 projecten met voor- en na-foto's."
+
+#: studiobaris.php
+msgid "your own number (max 50)."
+msgstr "eigen aantal (max 50)."
+
+#: studiobaris.php
+msgid "or"
+msgstr "of"
+
+#: studiobaris.php
+msgid "latest 5 reviews that customers chose to place on the website."
+msgstr "laatste 5 reviews die klanten op de website wilden plaatsen."
+
+#: studiobaris.php
+msgid "your own number."
+msgstr "eigen aantal."
+
+#: studiobaris.php
+msgid ""
+"Your 3 latest projects and your reviews are shown at the bottom of your "
+"homepage."
+msgstr "Onderaan je homepage staan je 3 nieuwste projecten en je reviews."
+
+#: studiobaris.php
+msgid ""
+"Want your 3 latest projects and your reviews on your homepage? Add a "
+"<strong>Shortcode</strong> block there with <code>[studiobaris-projecten "
+"limit=\"3\" view=\"compact\"]</code> and one with <code>[studiobaris-reviews"
+" limit=\"50\"]</code>. If that does not work, send us a message through the "
+"app."
+msgstr ""
+"Je 3 nieuwste projecten en je reviews op de homepage? Zet daar een blok "
+"<strong>Shortcode</strong> neer met <code>[studiobaris-projecten limit=\"3\""
+" view=\"compact\"]</code> en een met <code>[studiobaris-reviews "
+"limit=\"50\"]</code>. Lukt dat niet, stuur ons dan een berichtje via de app."
+
+#: studiobaris.php
+msgid ""
+"You already have a page %1$s, built with a page builder. We have not changed"
+" it. Add a <strong>Shortcode</strong> block to it with %2$s to show your "
+"projects."
+msgstr ""
+"Je hebt al een pagina %1$s, gemaakt met een paginabouwer. Daar hebben we "
+"niets aan veranderd. Zet er zelf een blok <strong>Shortcode</strong> op met "
+"%2$s om je projecten te tonen."
+
+#: studiobaris.php
+msgid "Clear cache"
+msgstr "Cache wissen"
+
+#: studiobaris.php
+msgid "Data is cached for 5 minutes. Not seeing your latest projects?"
+msgstr ""
+"De gegevens worden 5 minuten bewaard. Zie je je nieuwste projecten niet?"
+
+#: studiobaris.php
+msgid "Status"
+msgstr "Status"
+
+#: studiobaris.php
+msgid "Account slug"
+msgstr "Klant-slug"
+
+#: studiobaris.php
+msgid "e.g. smith-builders"
+msgstr "bijv. jansen-schilders"
+
+#: studiobaris.php
+msgid ""
+"The unique name of your business in StudioBaris. You find it in the app "
+"under \"Connect your website\"."
+msgstr ""
+"De unieke naam van jouw bedrijf in StudioBaris. Je vindt hem in de app onder"
+" \"Koppel je website\"."
+
+#: studiobaris.php
+msgid "License key"
+msgstr "License-key"
+
+#: studiobaris.php
+msgid "48 characters, only for your site"
+msgstr "48 tekens, alleen voor jouw site"
+
+#: studiobaris.php
+msgid "Show"
+msgstr "Tonen"
+
+#: studiobaris.php
+msgid "The personal key for this website. It is linked to this domain."
+msgstr ""
+"De persoonlijke sleutel voor deze website. Hij is gekoppeld aan dit domein."
+
+#: studiobaris.php
+msgid "Fill in both the slug and the license key."
+msgstr "Slug en license-key moeten beide ingevuld zijn."
+
+#: studiobaris.php
+msgid "Connection failed:"
+msgstr "Verbinding faalt:"
+
+#: studiobaris.php
+msgid "Connected to StudioBaris as"
+msgstr "Verbonden met StudioBaris als"
+
+#: studiobaris.php
+msgid "The slug is missing."
+msgstr "Slug ontbreekt."
+
+#: studiobaris.php
+msgid "The domain could not be determined."
+msgstr "Domein kon niet worden bepaald."
+
+#: studiobaris.php
+msgid "The license key does not match this slug."
+msgstr "License-key komt niet overeen met deze slug."
+
+#: studiobaris.php
+msgid "No account found for this slug."
+msgstr "Geen company gevonden voor deze slug."
+
+#: studiobaris.php
+msgid "This domain is not registered for this account."
+msgstr "Dit domein is niet geregistreerd voor deze account."
+
+#: studiobaris.php
+msgid "Could not connect to StudioBaris."
+msgstr "Verbinding met StudioBaris mislukte."
+
+#: studiobaris.php
+msgid "Cache cleared."
+msgstr "Cache gewist."
+
+#: studiobaris.php
+msgid "only visible to administrators"
+msgstr "alleen zichtbaar voor beheerders"
+
+#: studiobaris.php
+msgid "No projects to show yet."
+msgstr "Nog geen projecten om te tonen."
+
+#: studiobaris.php
+msgid "Before"
+msgstr "Voor"
+
+#: studiobaris.php
+msgid "Before the job"
+msgstr "Voor de klus"
+
+#: studiobaris.php
+msgid "During"
+msgstr "Tijdens"
+
+#: studiobaris.php
+msgid "During the job"
+msgstr "Tijdens de klus"
+
+#: studiobaris.php
+msgid "After"
+msgstr "Na"
+
+#: studiobaris.php
+msgid "After the job"
+msgstr "Na de klus"
+
+#: studiobaris.php
+msgid "More before"
+msgstr "Meer voor"
+
+#: studiobaris.php
+msgid "More after"
+msgstr "Meer na"
+
+#: studiobaris.php
+msgid "View this project"
+msgstr "Bekijk dit project"
+
+#: studiobaris.php
+msgid "No reviews to show yet."
+msgstr "Nog geen reviews om te tonen."
+
+#: studiobaris.php
+msgid "Close"
+msgstr "Sluiten"
+
+#: studiobaris.php
+msgid "Previous"
+msgstr "Vorige"
+
+#: studiobaris.php
+msgid "Next"
+msgstr "Volgende"
+
+#: studiobaris.php
+msgid "StudioBaris projects"
+msgstr "StudioBaris projecten"
+
+#: studiobaris.php
+msgid "Shows your StudioBaris projects with before and after photos."
+msgstr "Toont je StudioBaris-projecten met voor/na-fotos."
+
+#: studiobaris.php
+msgid "Projects"
+msgstr "Projecten"
+
+#: studiobaris.php
+msgid "Number"
+msgstr "Aantal"
+
+#: studiobaris.php
+msgid "Layout"
+msgstr "Weergave"
+
+#: studiobaris.php
+msgid "Grid"
+msgstr "Raster"
+
+#: studiobaris.php
+msgid "List"
+msgstr "Lijst"
+
+#: studiobaris.php
+msgid "Style"
+msgstr "Stijl"
+
+#: studiobaris.php
+msgid "Full (before/after)"
+msgstr "Volledig (voor/na)"
+
+#: studiobaris.php
+msgid "Compact"
+msgstr "Compact"
+
+#: studiobaris.php
+msgid "StudioBaris reviews"
+msgstr "StudioBaris reviews"
+
+#: studiobaris.php
+msgid "Shows your StudioBaris reviews."
+msgstr "Toont je StudioBaris-reviews."
+
+#: studiobaris.php
+msgid "Reviews"
+msgstr "Reviews"
+
+#: studiobaris.php
+msgid "Every 10 minutes (StudioBaris)"
+msgstr "Elke 10 minuten (StudioBaris)"
+
+#: studiobaris.php
+msgid "Job"
+msgstr "Klus"
+
+#: studiobaris.php
+msgid "%1$s in %2$s"
+msgstr "%1$s in %2$s"
+
+#: studiobaris.php
+msgid "More photos of this job"
+msgstr "Meer foto's van deze klus"
+
+#: studiobaris.php
+msgid "Project"
+msgstr "Project"
+
+#: studiobaris.php
+msgid "All projects"
+msgstr "Alle projecten"
+
+#: studiobaris.php
+msgid "Edit project"
+msgstr "Project bewerken"
+
+#: studiobaris.php
+msgid "View project"
+msgstr "Project bekijken"
+
+#: studiobaris.php
+msgid "Search projects"
+msgstr "Projecten zoeken"
+
+#: studiobaris.php
+msgid "No projects yet"
+msgstr "Nog geen projecten"
+
+#: studiobaris.php
+msgid "Jobs from the StudioBaris app"
+msgstr "Klussen uit de StudioBaris-app"
+
+#: studiobaris.php
+msgid "Get in touch"
+msgstr "Neem contact op"
+
+#: studiobaris.php
+msgid "Project (StudioBaris)"
+msgstr "Project (StudioBaris)"
+
+#: studiobaris.php
+msgid "Single project page from the StudioBaris app."
+msgstr "Losse projectpagina uit de StudioBaris-app."
+
+#: studiobaris.php
+msgid "Where should your projects go?"
+msgstr "Waar komen je projecten?"
+
+#: studiobaris.php
+msgid "Create a new page"
+msgstr "Nieuwe pagina maken"
+
+#: studiobaris.php
+msgid "Name of the new page"
+msgstr "Naam van de nieuwe pagina"
+
+#: studiobaris.php
+msgid ""
+"Already have a page for your work? Choose it; otherwise we create a new page"
+" with this name. The address follows the name."
+msgstr ""
+"Heb je al een pagina voor je werk, kies die dan; anders maken we een nieuwe "
+"met deze naam. Het adres volgt de naam."
+
+#: studiobaris.php
+msgid "A selection of our work. Click a project for the photos and the story."
+msgstr ""
+"Een greep uit ons werk. Klik op een project voor de foto's en het verhaal."
+
+#: studiobaris.php
+msgid "What customers say"
+msgstr "Wat klanten zeggen"
+
+#: studiobaris.php
+msgid "Recent projects"
+msgstr "Recente projecten"
+
+#: studiobaris.php
+msgid "Project pages are off. Projects only appear through the shortcodes."
+msgstr ""
+"Projectpagina's staan uit. Projecten verschijnen alleen via de shortcodes."
+
+#: studiobaris.php
+msgid ""
+"Fill in the slug and license key above and save. The plugin then turns every"
+" job into its own project page."
+msgstr ""
+"Vul hierboven de klant-slug en license-key in en sla op. Daarna maakt de "
+"plugin van elke klus een eigen projectpagina."
+
+#: studiobaris.php
+msgid ""
+"Your theme already has its own 'project' type (for example a portfolio). We "
+"do not write into it; use the shortcodes to show your projects."
+msgstr ""
+"Je thema heeft al een eigen soort 'project' (bijvoorbeeld een portfolio). "
+"Daar schrijven we niet tussen; gebruik de shortcodes om je projecten te "
+"tonen."
+
+#: studiobaris.php
+msgid "Your projects are on"
+msgstr "Je projecten staan op"
+
+#: studiobaris.php
+msgid ""
+"Go to <strong>Appearance &rarr; Editor &rarr; Navigation</strong>, open your"
+" menu, click <strong>+</strong> and choose your projects page. Then click "
+"<strong>Save</strong>."
+msgstr ""
+"Ga naar <strong>Weergave &rarr; Editor &rarr; Navigatie</strong>, open je "
+"menu, klik op <strong>+</strong> en kies je projectenpagina. Klik daarna op "
+"<strong>Opslaan</strong>."
+
+#: studiobaris.php
+msgid ""
+"Go to <strong>Appearance &rarr; Menus</strong>, tick your projects page "
+"under <strong>Pages</strong> on the left, click <strong>Add to Menu</strong>"
+" and then <strong>Save Menu</strong>. No menu on your site yet? Under "
+"<strong>Menu Settings</strong> at the bottom, tick the place where the menu "
+"should go (usually \"Primary\" or \"Header\")."
+msgstr ""
+"Ga naar <strong>Weergave &rarr; Menu's</strong>, vink links onder "
+"<strong>Pagina's</strong> je projectenpagina aan, klik op <strong>Aan menu "
+"toevoegen</strong> en daarna op <strong>Menu opslaan</strong>. Staat er nog "
+"geen menu op je site? Vink onderaan bij <strong>Menu-instellingen</strong> "
+"de plek aan waar het menu moet komen (meestal \"Hoofdmenu\" of \"Header\")."
+
+#: studiobaris.php
+msgid "Tip: add your projects to your menu."
+msgstr "Tip: zet je projecten in je menu."
+
+#: studiobaris.php
+msgid "The plugin creates the page but does not add it to your menu."
+msgstr "De plugin maakt de pagina aan, maar zet hem niet zelf in je menu."
+
+#: studiobaris.php
+msgid "Go to your menu"
+msgstr "Naar je menu"
+
+#: studiobaris.php
+msgid ""
+"Project pages are off (see the setting above). You can show your projects "
+"with <code>[studiobaris-projecten]</code>."
+msgstr ""
+"Projectpagina's staan uit (zie de instelling hierboven). Je projecten tonen "
+"kan met <code>[studiobaris-projecten]</code>."
+
+#: studiobaris.php
+msgid ""
+"This theme has its own project type. To leave your portfolio alone, "
+"StudioBaris creates no project pages here. Use <code>[studiobaris-"
+"projecten]</code> to show your projects."
+msgstr ""
+"Dit thema heeft een eigen projecttype. Om jouw portfolio niet te verstoren "
+"maakt StudioBaris hier geen projectpagina's. Gebruik <code>[studiobaris-"
+"projecten]</code> om je projecten te tonen."
+
+#: studiobaris.php
+msgid "%d removed."
+msgstr "%d verwijderd."
+
+#: studiobaris.php
+msgid "Sync error:"
+msgstr "Sync-fout:"
+
+#: studiobaris.php
+msgid ""
+"Every job from the app automatically becomes a real project page (with its "
+"own address, photos and text). This runs by itself every 10 minutes."
+msgstr ""
+"Elke klus uit de app wordt automatisch een echte projectpagina (met eigen "
+"adres, foto's en tekst). Dit loopt elke 10 minuten vanzelf."
+
+#: studiobaris.php
+msgid "Last sync: %1$s, %2$d projects."
+msgstr "Laatste sync: %1$s, %2$d projecten."
+
+#: studiobaris.php
+msgid "Sync now"
+msgstr "Nu synchroniseren"
+
+#: studiobaris.php
+msgid "No access."
+msgstr "Geen toegang."
+
+#: studiobaris.php
+msgid ""
+"Fill in your first name, business name and email address and agree to the "
+"terms."
+msgstr ""
+"Vul je voornaam, bedrijfsnaam en e-mailadres in en ga akkoord met de "
+"voorwaarden."
+
+#: studiobaris.php
+msgid "StudioBaris cannot be reached right now. Please try again shortly."
+msgstr "StudioBaris is nu niet bereikbaar. Probeer het zo nog eens."
+
+#: studiobaris.php
+msgid "Signing up did not work. Please try again shortly."
+msgstr "Aanmelden lukte niet. Probeer het zo nog eens."
+
+#: studiobaris.php
+msgid "Your request could not be sent. Email us at info@studiobaris.nl."
+msgstr "Je vraag kon niet worden verstuurd. Mail ons op info@studiobaris.nl."
+
+#: studiobaris.php
+msgid "Note: your security plugin is blocking the StudioBaris app."
+msgstr "Let op: je beveiligingsplugin houdt de StudioBaris-app tegen."
+
+#: studiobaris.php
+msgid ""
+"All-In-One Security blocks requests from outside. New projects then only "
+"appear on your site after up to 10 minutes."
+msgstr ""
+"All-In-One Security blokkeert verzoeken van buitenaf. Daardoor komen nieuwe "
+"projecten pas na maximaal 10 minuten op je site."
+
+#: studiobaris.php
+msgid ""
+"Fix: go to <strong>AIOS &rarr; Firewall &rarr; PHP rules &rarr; WP REST "
+"API</strong>, turn on the switch for <strong>studiobaris</strong> under "
+"<strong>Allowlisted REST routes</strong> and click <strong>Save PHP firewall"
+" settings</strong>."
+msgstr ""
+"Oplossing: ga naar <strong>AIOS &rarr; Firewall &rarr; PHP regels &rarr; WP "
+"REST API</strong>, zet onder <strong>Toegestane lijst REST routes</strong> "
+"het schuifje bij <strong>studiobaris</strong> aan en klik op <strong>PHP "
+"firewall instellingen opslaan</strong>."
+
+#: studiobaris.php
+msgid "Go to that setting"
+msgstr "Naar die instelling"
+
+#: studiobaris.php
+msgid "Projects and reviews via %s"
+msgstr "Projecten en reviews via %s"
+
+#: studiobaris.php
+msgid "Sync done: %d project page updated."
+msgid_plural "Sync done: %d project pages updated."
+msgstr[0] "Sync klaar: %d projectpagina bijgewerkt."
+msgstr[1] "Sync klaar: %d projectpagina's bijgewerkt."
+
+#: includes/kern.php
+msgid "The license key is missing."
+msgstr "De licentiesleutel ontbreekt."
+
+#: includes/kern.php
+msgid "StudioBaris has a problem right now. Please try again later."
+msgstr "StudioBaris heeft nu een storing. Probeer het later opnieuw."
+
+#: includes/kern.php
+msgid "Unknown error."
+msgstr "Onbekende fout."
+
+#: includes/kern.php
+msgid ""
+"These reviews come from customers who received a personal link after their "
+"job. The business cannot choose, change or remove reviews. Not all reviews "
+"may be shown here."
+msgstr ""
+"Deze reviews komen van klanten die na hun klus een persoonlijke link kregen."
+" Het bedrijf kan reviews niet uitkiezen, aanpassen of verwijderen. Mogelijk "
+"staan hier niet alle reviews."
+
+#: includes/kern.php
+msgctxt "URL slug of the projects page"
+msgid "projects"
+msgstr "projecten"
